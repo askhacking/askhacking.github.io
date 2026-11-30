@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 183 235" width="183" height="235">
+  <defs>
+    <linearGradient id="sGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DB6AC"/>
+      <stop offset="55%" stop-color="#26A69A"/>
+      <stop offset="100%" stop-color="#00897B"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#sGrad)" stroke-width="18" stroke-linecap="round">
+    <!-- Top arc with node at end -->
+    <path d="M 145 55 C 145 30 110 15 80 25 C 50 35 35 60 45 85 C 52 103 75 112 92 115"/>
+    <!-- Middle transition -->
+    <path d="M 92 115 C 115 118 140 128 148 148"/>
+    <!-- Bottom arc with node at end -->
+    <path d="M 148 148 C 156 170 145 200 115 212 C 85 224 45 215 35 190"/>
+  </g>
+  <!-- Circuit nodes at S endpoints -->
+  <circle cx="145" cy="55" r="10" fill="#4DB6AC"/>
+  <circle cx="35" cy="190" r="10" fill="#00897B"/>
+  <!-- Inner circuit traces -->
+  <path d="M 120 40 L 100 50 L 85 45" stroke="#26A69A" stroke-width="2" fill="none" opacity="0.6"/>
+  <circle cx="100" cy="50" r="3" fill="#26A69A" opacity="0.8"/>
+  <circle cx="85" cy="45" r="2.5" fill="#4DB6AC" opacity="0.8"/>
+  <path d="M 60 195 L 80 185 L 95 190" stroke="#00897B" stroke-width="2" fill="none" opacity="0.6"/>
+  <circle cx="80" cy="185" r="3" fill="#00897B" opacity="0.8"/>
+  <circle cx="95" cy="190" r="2.5" fill="#26A69A" opacity="0.8"/>
+</svg>

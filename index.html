@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setakarsa — Arie Rizki Pratomo | IT Middleware, Integration & AI Solutions</title>
+    <meta name="description" content="Portofolio resmi dan CV Arie Rizki Pratomo (Setakarsa) — IT Middleware & Integration Developer (SSIS, SFTP, REST API, SAG webMethods) serta solusi otomatisasi & AI.">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://setakarsa.my.id">
+    <meta property="og:title" content="Setakarsa — Arie Rizki Pratomo | IT Middleware & Integration">
+    <meta property="og:description" content="Merajut Karsa, Membangun Solusi. IT Middleware & Integration Developer (SSIS, SFTP, REST API, SAG webMethods) serta solusi otomatisasi & AI.">
+    <meta property="og:image" content="https://setakarsa.my.id/assets/pngBaru/logo-lengkap.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#2B2E30">
+
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64x64.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+    <!-- Tailwind CSS (offline build) -->
+    <link rel="stylesheet" href="assets/css/tailwind.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #2B2E30;
+            color: #F3F4F6;
+        }
+        /* Subtle Batik / Parang Circuit Pattern Background */
+        .nusantara-grid {
+            background-image:
+                radial-gradient(circle at 25px 25px, rgba(38, 166, 154, 0.08) 2px, transparent 0),
+                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 50px 50px, 50px 50px, 50px 50px;
+        }
+        .silver-gradient-text {
+            background: linear-gradient(135deg, #FFFFFF 0%, #D1D5DB 50%, #9CA3AF 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-glass {
+            background: rgba(39, 42, 44, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .card-glass:hover {
+            border-color: rgba(38, 166, 154, 0.45);
+            transform: translateY(-2px);
+        }
+        .batik-pattern {
+            background-image: url('../pattern-batik-circuit.svg');
+        }
+    </style>
+</head>
+<body class="nusantara-grid antialiased selection:bg-toska-500 selection:text-white">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-charcoal-950/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <!-- Brand Logo: Setakarsa (logo lengkap SVG) -->
+            <a href="#" class="flex items-center gap-3 group" aria-label="Setakarsa - beranda">
+                <img src="assets/setakarsa-logo-transparan.png" alt="Logo Setakarsa" width="1550" height="965" class="h-10 w-auto transition-transform duration-300 group-hover:scale-105">
+            </a>
+
+            <!-- Navigation Links (Desktop) -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-silver-300">
+                <a href="#tentang" class="hover:text-toska-400 transition">Tentang</a>
+                <a href="#keahlian" class="hover:text-toska-400 transition">Keahlian</a>
+                <a href="#pengalaman" class="hover:text-toska-400 transition">Pengalaman</a>
+                <a href="#portofolio" class="hover:text-toska-400 transition">Portofolio</a>
+                <a href="#pendidikan" class="hover:text-toska-400 transition">Pendidikan</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <!-- CTA Button (Desktop) -->
+                <a href="#kontak" class="hidden sm:inline-block px-4 py-2 rounded-lg bg-toska-500 hover:bg-toska-600 text-charcoal-950 font-semibold text-xs sm:text-sm transition shadow-lg shadow-toska-500/20">
+                    Mulai Kolaborasi
+                </a>
+
+                <!-- Hamburger Button (Mobile) -->
+                <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"
+                        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg bg-charcoal-800 border border-white/10 text-silver-200 hover:text-toska-400 hover:border-toska-500/40 transition">
+                    <!-- Ikon hamburger -->
+                    <svg id="icon-hamburger" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>
+                    </svg>
+                    <!-- Ikon tutup (X) -->
+                    <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-charcoal-950/95 backdrop-blur-md">
+            <nav class="px-6 py-4 flex flex-col gap-1 text-sm font-medium text-silver-300">
+                <a href="#tentang" class="mobile-nav-link block px-3 py-2.5 rounded-lg hover:bg-charcoal-800 hover:text-toska-400 transition">Tentang</a>
+                <a href="#keahlian" class="mobile-nav-link block px-3 py-2.5 rounded-lg hover:bg-charcoal-800 hover:text-toska-400 transition">Keahlian</a>
+                <a href="#pengalaman" class="mobile-nav-link block px-3 py-2.5 rounded-lg hover:bg-charcoal-800 hover:text-toska-400 transition">Pengalaman</a>
+                <a href="#portofolio" class="mobile-nav-link block px-3 py-2.5 rounded-lg hover:bg-charcoal-800 hover:text-toska-400 transition">Portofolio</a>
+                <a href="#pendidikan" class="mobile-nav-link block px-3 py-2.5 rounded-lg hover:bg-charcoal-800 hover:text-toska-400 transition">Pendidikan</a>
+                <a href="#kontak" class="mobile-nav-link mt-2 block px-3 py-2.5 rounded-lg bg-toska-500 hover:bg-toska-600 text-charcoal-950 font-bold text-center transition">Mulai Kolaborasi</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="tentang" class="relative pt-12 pb-16 md:pt-24 md:pb-28 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Content -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-charcoal-800 border border-toska-500/30 text-[11px] sm:text-xs font-mono text-toska-400">
+                    <span class="w-2 h-2 rounded-full bg-toska-500 animate-pulse"></span>
+                    Open to Remote Freelance &amp; Enterprise Integration
+                </div>
+
+                <div class="space-y-2">
+                    <p class="text-xs sm:text-sm font-mono uppercase tracking-widest text-silver-400">Personal Brand &amp; Portfolio — Arie Rizki Pratomo, S.Kom</p>
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.12] text-white">
+                        Merajut Karsa,<br>
+                        <span class="silver-gradient-text">Membangun Solusi.</span>
+                    </h1>
+                </div>
+
+                <p class="text-base sm:text-lg text-silver-300 leading-relaxed max-w-2xl">
+                    Saya <strong class="text-white">Arie Rizki Pratomo</strong>, seorang <strong class="text-toska-400">IT Middleware &amp; Integration Developer</strong> yang berfokus membangun jembatan data dan layanan antar-sistem skala enterprise. Berpengalaman sejak 2020 dalam ekosistem integrasi perbankan &amp; multifinance menggunakan <span class="font-mono text-sm text-white bg-charcoal-800 px-1.5 py-0.5 rounded">SSIS</span>, <span class="font-mono text-sm text-white bg-charcoal-800 px-1.5 py-0.5 rounded">SFTP</span>, <span class="font-mono text-sm text-white bg-charcoal-800 px-1.5 py-0.5 rounded">REST API</span>, dan <span class="font-mono text-sm text-white bg-charcoal-800 px-1.5 py-0.5 rounded">SAG webMethods</span>.
+                </p>
+
+                <!-- Quick Highlights -->
+                <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-2 max-w-lg">
+                    <div class="p-3 rounded-xl bg-charcoal-950/60 border border-white/5">
+                        <div class="text-xl sm:text-2xl font-bold text-white">5+ Thn</div>
+                        <div class="text-[11px] sm:text-xs text-silver-400 mt-0.5">Enterprise Integration</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-charcoal-950/60 border border-white/5">
+                        <div class="text-xl sm:text-2xl font-bold text-toska-400">8+ Sistem</div>
+                        <div class="text-[11px] sm:text-xs text-silver-400 mt-0.5">Produksi Finansial</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-charcoal-950/60 border border-white/5">
+                        <div class="text-xl sm:text-2xl font-bold text-white">ETL &amp; AI</div>
+                        <div class="text-[11px] sm:text-xs text-silver-400 mt-0.5">Data &amp; Automation</div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-3">
+                    <a href="#portofolio" class="px-6 py-3 rounded-xl bg-toska-500 hover:bg-toska-600 text-charcoal-950 font-bold text-sm transition text-center">
+                        Lihat Portofolio Proyek
+                    </a>
+                    <a href="https://linkedin.com/in/arie-rizki-pratomo" target="_blank" rel="noopener" class="px-6 py-3 rounded-xl bg-charcoal-800 hover:bg-charcoal-700 text-white border border-white/10 font-medium text-sm transition text-center">
+                        Profil LinkedIn ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Illustration: Gunungan Setakarsa -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative w-full max-w-md p-6 sm:p-8 rounded-3xl card-glass shadow-2xl">
+                    <!-- Decorative Code Tags -->
+                    <div class="flex items-center justify-between text-xs font-mono text-silver-400 mb-4 border-b border-white/10 pb-3">
+                        <span class="flex items-center gap-1.5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-charcoal-600"></span>
+                            <span class="w-2.5 h-2.5 rounded-full bg-silver-400"></span>
+                            <span class="w-2.5 h-2.5 rounded-full bg-toska-500"></span>
+                        </span>
+                        <span>setakarsa.architecture.xml</span>
+                    </div>
+
+                    <!-- Aset: Gunungan Setakarsa (PNG transparan) -->
+                    <img src="assets/gunungan-transparan.png" alt="Ilustrasi gunungan Setakarsa dengan motif sirkuit"
+                         class="h-64 sm:h-72 lg:h-80 w-auto mx-auto object-contain" width="1196" height="1696" loading="eager">
+
+                    <!-- Filosofi Singkat -->
+                    <div class="mt-4 pt-4 border-t border-white/10 text-xs text-silver-300 leading-relaxed">
+                        <span class="text-toska-400 font-semibold">Filosofi Setakarsa:</span> <em>Seta</em> (kejernihan logika) &amp; <em>Karsa</em> (daya cipta)—menyatukan ketelitian rekayasa sistem dengan akar budaya Nusantara.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CORE SKILLS SECTION -->
+    <section id="keahlian" class="py-16 md:py-20 bg-charcoal-950/60 border-y border-white/5">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-2xl mb-10 md:mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-toska-400">Kompetensi Teknis</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">Keahlian Inti &amp; Teknologi</h2>
+                <p class="text-silver-400 text-sm mt-2">Spesialisasi dalam integrasi data skala besar, otomasi pertukaran file aman, layanan API, serta pengembangan aplikasi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+                <!-- Card 1 -->
+                <div class="p-6 rounded-2xl card-glass transition duration-300">
+                    <div class="w-10 h-10 rounded-lg bg-toska-500/15 border border-toska-500/30 flex items-center justify-center text-toska-400 font-mono font-bold mb-4">
+                        01
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Integration &amp; Middleware</h3>
+                    <p class="text-xs text-silver-400 mb-4 leading-relaxed">Orkestrasi aliran data antar-sistem enterprise secara real-time maupun batch terjadwal.</p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-toska-400">SSIS</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">SAG webMethods</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">REST API</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">SFTP</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">ETL</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-6 rounded-2xl card-glass transition duration-300">
+                    <div class="w-10 h-10 rounded-lg bg-white/10 border border-white/15 flex items-center justify-center text-white font-mono font-bold mb-4">
+                        02
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Bahasa Pemrograman</h3>
+                    <p class="text-xs text-silver-400 mb-4 leading-relaxed">Pengembangan logika backend, layanan integrasi, dan utilitas desktop/console.</p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-white">Java</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">C#</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">VB.NET</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">SQL</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-6 rounded-2xl card-glass transition duration-300">
+                    <div class="w-10 h-10 rounded-lg bg-toska-500/15 border border-toska-500/30 flex items-center justify-center text-toska-400 font-mono font-bold mb-4">
+                        03
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Databases &amp; Data</h3>
+                    <p class="text-xs text-silver-400 mb-4 leading-relaxed">Pengolahan data transaksional, rekonsiliasi finansial, dan integrasi berbasis file.</p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-toska-400">SQL Server</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">Oracle</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">PostgreSQL</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">Data Processing</span>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="p-6 rounded-2xl card-glass transition duration-300">
+                    <div class="w-10 h-10 rounded-lg bg-white/10 border border-white/15 flex items-center justify-center text-white font-mono font-bold mb-4">
+                        04
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Aplikasi, Infra &amp; AI</h3>
+                    <p class="text-xs text-silver-400 mb-4 leading-relaxed">Pengembangan aplikasi web/desktop, administrasi Linux dasar, serta AI data training.</p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-white">Web &amp; Desktop App</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">Linux</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-silver-200">Networking</span>
+                        <span class="px-2.5 py-1 text-xs font-mono rounded bg-charcoal-800 text-toska-400">AI Data Review</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE TIMELINE -->
+    <section id="pengalaman" class="py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-2xl mb-10 md:mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-toska-400">Jejak Karier</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">Pengalaman Profesional</h2>
+            </div>
+
+            <div class="space-y-6 sm:space-y-8 border-l-2 border-charcoal-700 ml-3 pl-6 sm:pl-8 relative">
+
+                <!-- Role 1 -->
+                <div class="relative">
+                    <span class="w-4 h-4 rounded-full bg-toska-500 ring-4 ring-charcoal-900 absolute -left-[33px] sm:-left-[41px] top-1.5"></span>
+                    <div class="p-5 sm:p-6 rounded-2xl card-glass">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="text-lg sm:text-xl font-bold text-white">IT Middleware Developer <span class="text-toska-400 font-medium block sm:inline">(Client Project: Adira Finance)</span></h3>
+                            <span class="px-3 py-1 rounded-full text-xs font-mono bg-toska-500/15 text-toska-400 border border-toska-500/30">Maret 2021 – Sekarang</span>
+                        </div>
+                        <p class="text-sm font-medium text-silver-300 mb-4">PT Indocyber Global Teknologi (Penempatan Proyek Enterprise)</p>
+                        <ul class="space-y-2 text-sm text-silver-300 list-disc list-outside pl-4 sm:list-inside sm:pl-0">
+                            <li>Merancang dan memelihara solusi integrasi data serta layanan antar-sistem enterprise skala nasional.</li>
+                            <li>Mengembangkan integrasi <strong class="text-white">New Credit Scoring</strong> dengan <strong class="text-white">Credit Bureau Indonesia (CBI)</strong> menggunakan <span class="font-mono text-xs text-toska-400">SAG webMethods</span>.</li>
+                            <li>Membangun layanan integrasi <strong class="text-white">REST API</strong> baru antara sistem internal <strong class="text-white">ACI dan ADIRAKU</strong>.</li>
+                            <li>Mengembangkan aliran data (<em class="text-silver-200">data feeds</em>) untuk <strong class="text-white">WhatsApp Chatbot</strong> baik melalui jalur <span class="font-mono text-xs text-toska-400">SFTP</span> maupun <span class="font-mono text-xs text-toska-400">REST API</span> menggunakan <span class="font-mono text-xs text-toska-400">SSIS</span>.</li>
+                            <li>Membangun otomasi pengiriman data asuransi ke <strong class="text-white">Sinarmas</strong>, sistem registrasi <strong class="text-white">Autodebet &amp; Autodebet BRI Adira</strong>, serta <strong class="text-white">E-Reconciliation Virtual Account (BDI)</strong> via SFTP.</li>
+                            <li>Mengembangkan proses integrasi <strong class="text-white">Collection Scoring</strong> harian (EOD) dan bulanan (EOM) berbasis SSIS.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="relative">
+                    <span class="w-3.5 h-3.5 rounded-full bg-silver-400 ring-4 ring-charcoal-900 absolute -left-[32px] sm:-left-[40px] top-1.5"></span>
+                    <div class="p-5 sm:p-6 rounded-2xl card-glass">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                            <h3 class="text-lg font-bold text-white">Java Developer</h3>
+                            <span class="text-xs font-mono text-silver-400">Oktober 2020 – Sekarang</span>
+                        </div>
+                        <p class="text-sm text-silver-400">PT Indocyber Global Teknologi</p>
+                    </div>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="relative">
+                    <span class="w-3.5 h-3.5 rounded-full bg-charcoal-600 ring-4 ring-charcoal-900 absolute -left-[32px] sm:-left-[40px] top-1.5"></span>
+                    <div class="p-5 sm:p-6 rounded-2xl card-glass">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="text-lg font-bold text-white">User Interface Designer (Freelance)</h3>
+                            <span class="text-xs font-mono text-silver-400">2019 – Oktober 2020</span>
+                        </div>
+                        <p class="text-sm text-silver-300">Menyelesaikan berbagai proyek perancangan antarmuka pengguna (UI Design) untuk klien secara independen—menjadi fondasi kepekaan visual dalam pengembangan aplikasi.</p>
+                    </div>
+                </div>
+
+                <!-- Role 4 -->
+                <div class="relative">
+                    <span class="w-3.5 h-3.5 rounded-full bg-charcoal-600 ring-4 ring-charcoal-900 absolute -left-[32px] sm:-left-[40px] top-1.5"></span>
+                    <div class="p-5 sm:p-6 rounded-2xl card-glass">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                            <h3 class="text-base font-bold text-white">Pengalaman Awal Industri &amp; Magang</h3>
+                            <span class="text-xs font-mono text-silver-400">2014 &amp; 2018</span>
+                        </div>
+                        <p class="text-sm text-silver-400">Data Entry Operator Intern di <strong class="text-silver-200">PT Telkom Akses Karawang</strong> (Juli 2018) &bull; Production Operator di <strong class="text-silver-200">SUMCO Bekasi</strong> (Agu – Nov 2014).</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SHOWCASE SECTION -->
+    <section id="portofolio" class="py-16 md:py-20 bg-charcoal-950/60 border-y border-white/5 batik-pattern">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 md:mb-12 gap-4">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-toska-400">Studi Kasus &amp; Karya</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">Portofolio Integrasi Sistem</h2>
+                </div>
+                <p class="text-sm text-silver-400 max-w-md">Sorotan proyek integrasi data dan layanan kritikal pada sektor pembiayaan dan perbankan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+
+                <!-- Project 1 -->
+                <article class="p-6 rounded-2xl card-glass flex flex-col justify-between transition duration-300">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-mono text-toska-400 mb-3">
+                            <span>ENTERPRISE MIDDLEWARE</span>
+                            <span>CBI &bull; Adira</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">New Credit Scoring Integration</h3>
+                        <p class="text-sm text-silver-300 leading-relaxed mb-4">
+                            Membangun jalur pertukaran data penilaian kredit antara sistem internal Adira Finance dengan Credit Bureau Indonesia (CBI) secara akurat dan aman.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-charcoal-800 text-silver-200">SAG webMethods</span>
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-charcoal-800 text-silver-200">Credit Scoring</span>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="p-6 rounded-2xl card-glass flex flex-col justify-between transition duration-300">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-mono text-toska-400 mb-3">
+                            <span>API &amp; OMNICHANNEL</span>
+                            <span>ACI &bull; ADIRAKU &bull; WA</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">REST API &amp; WhatsApp Chatbot Feeds</h3>
+                        <p class="text-sm text-silver-300 leading-relaxed mb-4">
+                            Mengembangkan integrasi REST API penghubung ACI–ADIRAKU serta aliran data otomatis via REST API &amp; SFTP untuk mendukung layanan pelanggan WhatsApp Chatbot.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-charcoal-800 text-silver-200">REST API</span>
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-charcoal-800 text-silver-200">SSIS</span>
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-charcoal-800 text-silver-200">SFTP</span>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="p-6 rounded-2xl card-glass flex flex-col justify-between transition duration-300">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-mono text-toska-400 mb-3">
+                            <span>FINANCIAL ETL &amp; RECON</span>
+                            <span>BRI &bull; BDI &bull; Sinarmas</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Autodebet, VA E-Recon &amp; Insurance Feeds</h3>
+                        <p class="text-sm text-silver-300 leading-relaxed mb-4">
+                            Otomasi pemrosesan file finansial untuk registrasi Autodebet BRI, E-Reconciliation Virtual Account (BDI), data asuransi Sinarmas, dan Collection Scoring EOD/EOM.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-charcoal-800 text-silver-200">SSIS ETL</span>
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-charcoal-800 text-silver-200">SQL Server</span>
+                        <span class="text-xs font-mono px-2 py-0.5 rounded bg-charcoal-800 text-silver-200">SFTP Automation</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATION -->
+    <section id="pendidikan" class="py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+
+            <!-- Education -->
+            <div class="p-6 sm:p-8 rounded-2xl card-glass">
+                <span class="text-xs font-mono uppercase tracking-widest text-toska-400">Latar Belakang Akademik</span>
+                <h2 class="text-xl sm:text-2xl font-bold text-white mt-1 mb-6">Pendidikan</h2>
+                <div class="space-y-5">
+                    <div>
+                        <div class="flex flex-wrap justify-between items-start gap-2">
+                            <h3 class="font-bold text-white">Sarjana Ilmu Komputer (S.Kom)</h3>
+                            <span class="text-xs font-mono text-toska-400">2016 – 2020</span>
+                        </div>
+                        <p class="text-sm text-silver-300">Universitas Singaperbangsa Karawang — Teknik Informatika / Ilmu Komputer</p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10">
+                        <div class="flex flex-wrap justify-between items-start gap-2">
+                            <h3 class="font-bold text-white">Teknik Komputer dan Jaringan</h3>
+                            <span class="text-xs font-mono text-silver-400">2013 – 2016</span>
+                        </div>
+                        <p class="text-sm text-silver-300">SMKN 2 Cikarang Barat</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications & Freelance Availability -->
+            <div class="p-6 sm:p-8 rounded-2xl card-glass flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-toska-400">Kredensial &amp; Fokus Layanan</span>
+                    <h2 class="text-xl sm:text-2xl font-bold text-white mt-1 mb-6">Sertifikasi &amp; Layanan Remote</h2>
+                    <div class="p-4 rounded-xl bg-charcoal-950/70 border border-toska-500/25 mb-5">
+                        <div class="text-xs font-mono text-toska-400">CERTIFICATION</div>
+                        <div class="font-bold text-white mt-0.5">Google IT Support Specialization</div>
+                    </div>
+                    <p class="text-sm text-silver-300 leading-relaxed">
+                        Tersedia untuk proyek <strong class="text-white">Remote Freelance</strong> di bidang:
+                    </p>
+                    <ul class="mt-2 space-y-1.5 text-sm text-silver-300 list-disc list-inside">
+                        <li>Data Integration &amp; ETL Pipeline Development (SSIS / SQL)</li>
+                        <li>REST API &amp; File-Based (SFTP) System Integration</li>
+                        <li>AI Data Training, Evaluation &amp; Content Review (Bahasa Indonesia)</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer id="kontak" class="bg-charcoal-950 border-t border-white/10 py-12 md:py-14">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+            <div class="space-y-3">
+                <img src="assets/setakarsa-logo-transparan.png" alt="Logo Setakarsa — IT &amp; AI Solutions" width="1550" height="965" class="h-24 sm:h-28 w-auto">
+                <p class="text-sm text-silver-400 max-w-md">
+                    Arie Rizki Pratomo — Jawa Barat, Indonesia. Mari berdiskusi mengenai kebutuhan integrasi sistem, otomasi data, atau kolaborasi proyek digital Anda.
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                <a href="mailto:arierizkipratomo@gmail.com" class="px-5 py-3 rounded-xl bg-toska-500 hover:bg-toska-600 text-charcoal-950 font-bold text-sm transition text-center break-all">
+                    arierizkipratomo@gmail.com
+                </a>
+                <a href="https://linkedin.com/in/arie-rizki-pratomo" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-charcoal-800 hover:bg-charcoal-700 text-white border border-white/10 font-medium text-sm transition text-center">
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-6 mt-10 pt-6 border-t border-white/5 flex flex-col sm:flex-row justify-between text-xs text-silver-400 gap-2">
+            <span>&copy; 2026 Setakarsa — Arie Rizki Pratomo. All rights reserved.</span>
+            <span class="font-mono">Merajut Karsa, Membangun Solusi.</span>
+        </div>
+    </footer>
+
+    <!-- Mobile menu toggle -->
+    <script>
+        (function () {
+            var btn = document.getElementById('mobile-menu-btn');
+            var menu = document.getElementById('mobile-menu');
+            var iconOpen = document.getElementById('icon-hamburger');
+            var iconClose = document.getElementById('icon-close');
+
+            function toggleMenu(force) {
+                var willOpen = typeof force === 'boolean' ? force : menu.classList.contains('hidden');
+                menu.classList.toggle('hidden', !willOpen);
+                iconOpen.classList.toggle('hidden', willOpen);
+                iconClose.classList.toggle('hidden', !willOpen);
+                btn.setAttribute('aria-expanded', String(willOpen));
+                btn.setAttribute('aria-label', willOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+            }
+
+            btn.addEventListener('click', function () { toggleMenu(); });
+
+            // Tutup menu saat salah satu link diklik
+            menu.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+                link.addEventListener('click', function () { toggleMenu(false); });
+            });
+
+            // Tutup menu saat layar diperbesar ke desktop
+            window.addEventListener('resize', function () {
+                if (window.innerWidth >= 768) toggleMenu(false);
+            });
+        })();
+    </script>
+
+</body>
+</html>

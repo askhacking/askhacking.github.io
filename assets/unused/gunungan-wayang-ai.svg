@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 520" width="460" height="520" fill="none">
+  <defs>
+    <linearGradient id="gununganFill" x1="230" y1="25" x2="230" y2="445" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26A69A" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#363A3D" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#1D1F21" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="silverStroke" x1="80" y1="40" x2="380" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#D1D5DB"/>
+      <stop offset="100%" stop-color="#9CA3AF"/>
+    </linearGradient>
+    <linearGradient id="toskaGlow" x1="230" y1="25" x2="230" y2="445" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4DB6AC"/>
+      <stop offset="100%" stop-color="#26A69A"/>
+    </linearGradient>
+    <linearGradient id="toskaDark" x1="230" y1="25" x2="230" y2="445" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26A69A"/>
+      <stop offset="100%" stop-color="#00897B"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Daun Wayang (Gunungan) Silhouette - wider, more traditional shape -->
+  <path d="M230 25 C280 105, 370 215, 392 325 C400 370, 375 420, 335 435 L125 435 C85 420, 60 370, 68 325 C90 215, 180 105, 230 25 Z"
+        fill="url(#gununganFill)" stroke="url(#toskaGlow)" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Inner Double-Line Gunungan Contour -->
+  <path d="M230 52 C272 122, 352 222, 372 318 C379 355, 358 398, 322 412 L138 412 C102 398, 81 355, 88 318 C108 222, 188 122, 230 52 Z"
+        stroke="rgba(255,255,255,0.18)" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- Central Trunk / Batang Utama - thicker, more prominent -->
+  <line x1="230" y1="68" x2="230" y2="445" stroke="url(#silverStroke)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Toska accent lines flanking trunk -->
+  <line x1="220" y1="118" x2="220" y2="420" stroke="#26A69A" stroke-width="1.6" stroke-opacity="0.7"/>
+  <line x1="240" y1="118" x2="240" y2="420" stroke="#26A69A" stroke-width="1.6" stroke-opacity="0.7"/>
+
+  <!-- FULL CIRCUIT TREE BRANCHES - Layer 1 (Top Crown) -->
+  <path d="M230 88 L205 112 L185 112" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 88 L255 112 L275 112" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="182" cy="112" r="4" fill="#26A69A"/>
+  <circle cx="278" cy="112" r="4" fill="#26A69A"/>
+
+  <!-- Layer 2 -->
+  <path d="M230 118 L198 145 L172 145" stroke="#4DB6AC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 118 L262 145 L288 145" stroke="#4DB6AC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="168" cy="145" r="4" fill="#4DB6AC"/>
+  <circle cx="292" cy="145" r="4" fill="#4DB6AC"/>
+
+  <!-- Layer 3 - wider spread -->
+  <path d="M230 150 L190 180 L158 180 L145 168" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 150 L270 180 L302 180 L315 168" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="142" cy="165" r="4.5" fill="#26A69A"/>
+  <circle cx="318" cy="165" r="4.5" fill="#26A69A"/>
+
+  <!-- Layer 4 - mid section with angle -->
+  <path d="M230 185 L182 218 L148 218 L132 205" stroke="url(#silverStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 185 L278 218 L312 218 L328 205" stroke="url(#silverStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="201" r="4.5" fill="#FFFFFF"/>
+  <circle cx="332" cy="201" r="4.5" fill="#FFFFFF"/>
+
+  <!-- Layer 5 - lower mid, longest branches -->
+  <path d="M230 225 L175 262 L138 262 L118 278" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 225 L285 262 L322 262 L342 278" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="114" cy="282" r="5" fill="#26A69A"/>
+  <circle cx="346" cy="282" r="5" fill="#26A69A"/>
+
+  <!-- Layer 6 - lower section -->
+  <path d="M230 270 L168 310 L128 310 L108 328" stroke="#4DB6AC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 270 L292 310 L332 310 L352 328" stroke="#4DB6AC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="104" cy="332" r="5" fill="#4DB6AC"/>
+  <circle cx="356" cy="332" r="5" fill="#4DB6AC"/>
+
+  <!-- Layer 7 - bottom branches -->
+  <path d="M230 320 L162 362 L122 362 L102 380" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 320 L298 362 L338 362 L358 380" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="98" cy="385" r="5" fill="#26A69A"/>
+  <circle cx="362" cy="385" r="5" fill="#26A69A"/>
+
+  <!-- Layer 8 - root spread -->
+  <path d="M230 375 L155 415 L115 415" stroke="url(#silverStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 375 L305 415 L345 415" stroke="url(#silverStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="111" cy="415" r="4.5" fill="#D1D5DB"/>
+  <circle cx="349" cy="415" r="4.5" fill="#D1D5DB"/>
+
+  <!-- Sub-branches / twigs for density -->
+  <path d="M205 112 L195 128 M255 112 L265 128" stroke="#26A69A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M198 145 L185 162 M262 145 L275 162" stroke="#4DB6AC" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M190 180 L175 198 M270 180 L285 198" stroke="#26A69A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M182 218 L168 238 M278 218 L292 238" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M175 262 L160 282 M285 262 L300 282" stroke="#26A69A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M168 310 L152 330 M292 310 L308 330" stroke="#4DB6AC" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M162 362 L145 382 M298 362 L315 382" stroke="#26A69A" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Central Hexagonal AI & API Core Node - larger, more prominent -->
+  <polygon points="230,195 272,220 272,270 230,295 188,270 188,220"
+           fill="#1D1F21" stroke="#26A69A" stroke-width="3" filter="url(#softGlow)"/>
+  <polygon points="230,204 264,224 264,266 230,286 196,266 196,224"
+           fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <text x="230" y="238" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="17" font-weight="700" letter-spacing="1">AI</text>
+  <text x="230" y="258" text-anchor="middle" fill="#26A69A" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">&lt;API/&gt;</text>
+
+  <!-- Circuit lines connecting core to branches -->
+  <path d="M230 195 L230 150 M230 295 L230 320 M188 220 L168 218 M272 220 L292 218 M188 270 L162 262 M272 270 L298 262"
+        stroke="#26A69A" stroke-width="1.2" stroke-opacity="0.5" stroke-dasharray="3 3"/>
+
+  <!-- Ornamental Batik / Sulur Curves at bottom - more elaborate -->
+  <path d="M185 412 C175 385, 148 372, 125 385 C110 394, 112 412, 128 415 C142 418, 155 408, 150 395 C146 384, 132 382, 125 390"
+        stroke="url(#silverStroke)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <path d="M275 412 C285 385, 312 372, 335 385 C350 394, 348 412, 332 415 C318 418, 305 408, 310 395 C314 384, 328 382, 335 390"
+        stroke="url(#silverStroke)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <!-- Additional small batik curls -->
+  <path d="M160 405 C150 395, 138 398, 135 408 C132 418, 142 425, 152 422" stroke="#26A69A" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M300 405 C310 395, 322 398, 325 408 C328 418, 318 425, 308 422" stroke="#26A69A" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Base Pedestal (Gapura / Pondasi Gunungan) - wider, more ornate -->
+  <rect x="138" y="435" width="184" height="38" rx="8" fill="#1D1F21" stroke="#26A69A" stroke-width="2.5"/>
+  <rect x="148" y="442" width="164" height="24" rx="4" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <text x="230" y="459" text-anchor="middle" fill="#F3F4F6" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" letter-spacing="3">SETAKARSA</text>
+
+  <!-- Floating Code Accents -->
+  <text x="42" y="155" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="17" font-weight="600">&lt;/&gt;</text>
+  <text x="382" y="155" fill="#26A69A" font-family="JetBrains Mono, monospace" font-size="17" font-weight="600">{ }</text>
+  <text x="32" y="285" fill="#26A69A" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600">0101</text>
+  <text x="388" y="285" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600">ETL</text>
+  <text x="52" y="405" fill="#4DB6AC" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">SQL</text>
+  <text x="372" y="405" fill="#D1D5DB" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">NoSQL</text>
+
+  <!-- Small decorative nodes at gunungan tips -->
+  <circle cx="230" cy="28" r="3.5" fill="#4DB6AC"/>
+  <circle cx="230" cy="52" r="2.5" fill="#26A69A"/>
+</svg>

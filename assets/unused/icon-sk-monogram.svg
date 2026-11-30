@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="180" height="120" fill="none">
+  <defs>
+    <linearGradient id="skSilver" x1="20" y1="15" x2="160" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#D1D5DB"/>
+      <stop offset="100%" stop-color="#9CA3AF"/>
+    </linearGradient>
+    <linearGradient id="skToska" x1="20" y1="15" x2="90" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4DB6AC"/>
+      <stop offset="100%" stop-color="#00897B"/>
+    </linearGradient>
+    <linearGradient id="skToskaDark" x1="20" y1="15" x2="90" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26A69A"/>
+      <stop offset="100%" stop-color="#00695C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stylized Batik 'S' with circuit accents -->
+  <g transform="translate(5, 5)">
+    <!-- Main S body -->
+    <path d="M78 28 C78 16, 64 12, 49 12 C31 12, 20 21, 20 35 C20 50, 33 56, 51 60 C65 63, 71 67, 71 75 C71 83, 62 88, 48 88 C35 88, 26 82, 23 73 L10 80 C15 95, 29 103, 48 103 C71 103, 86 92, 86 74 C86 58, 74 50, 54 46 C40 43, 35 39, 35 33 C35 27, 41 24, 50 24 C59 24, 65 27, 67 33 L78 28 Z"
+          fill="url(#skToska)"/>
+    <!-- Batik parang curves inside S -->
+    <path d="M38 32 C42 26, 52 24, 60 27 C68 30, 72 36, 68 42 C64 48, 54 50, 46 47 C38 44, 34 38, 38 32"
+          stroke="#1D1F21" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <path d="M32 50 C38 45, 48 44, 56 48 C64 52, 66 58, 60 62 C54 66, 44 65, 38 61 C32 57, 30 52, 34 48"
+          stroke="#1D1F21" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <path d="M42 72 C48 68, 58 70, 62 76 C66 82, 62 88, 54 90 C46 92, 38 88, 36 82 C34 76, 38 72, 44 70"
+          stroke="#1D1F21" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <!-- Circuit nodes in S -->
+    <circle cx="58" cy="36" r="2.5" fill="#FFFFFF"/>
+    <circle cx="48" cy="58" r="2.5" fill="#FFFFFF"/>
+    <circle cx="56" cy="78" r="2.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- K Letter - integrated with S, slightly overlapping -->
+  <g transform="translate(78, 5)">
+    <path d="M12 10 H28 V48 L60 10 H78 L43 52 L80 100 H61 L28 58 V100 H12 V10 Z"
+          fill="url(#skSilver)"/>
+    <!-- Circuit accent on K's vertical stem -->
+    <line x1="20" y1="25" x2="20" y2="45" stroke="#26A69A" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="20" cy="35" r="2.5" fill="#26A69A"/>
+  </g>
+
+  <!-- Circuit Bridge connecting S & K - central fusion point -->
+  <g transform="translate(65, 45)">
+    <path d="M0 0 H20 M5 -10 L18 -10 M3 12 L16 12" stroke="#26A69A" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3" fill="#FFFFFF"/>
+    <circle cx="20" cy="0" r="3" fill="#4DB6AC"/>
+    <circle cx="5" cy="-10" r="2.5" fill="#4DB6AC"/>
+    <circle cx="3" cy="12" r="2.5" fill="#4DB6AC"/>
+    <!-- Central fusion node -->
+    <circle cx="10" cy="0" r="4" fill="#1D1F21" stroke="#26A69A" stroke-width="2"/>
+  </g>
+
+  <!-- Small gunungan accent at bottom right of K -->
+  <g transform="translate(135, 75) scale(0.35)">
+    <path d="M30 5 C40 25, 60 55, 65 90 C67 100, 62 112, 52 115 L8 115 C-2 112, -7 100, -5 90 C0 55, 20 25, 30 5 Z"
+          fill="rgba(38,166,154,0.15)" stroke="#26A69A" stroke-width="2.5"/>
+    <line x1="30" y1="18" x2="30" y2="115" stroke="#D1D5DB" stroke-width="2"/>
+    <path d="M30 35 L22 45 L16 45 M30 35 L38 45 L44 45" stroke="#26A69A" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M30 60 L20 72 L12 72 M30 60 L40 72 L48 72" stroke="#26A69A" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M30 85 L22 95 L16 95 M30 85 L38 95 L44 95" stroke="#26A69A" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="14" cy="45" r="2.5" fill="#26A69A"/>
+    <circle cx="46" cy="45" r="2.5" fill="#26A69A"/>
+    <circle cx="10" cy="72" r="2.5" fill="#26A69A"/>
+    <circle cx="50" cy="72" r="2.5" fill="#26A69A"/>
+    <circle cx="14" cy="95" r="2.5" fill="#26A69A"/>
+    <circle cx="46" cy="95" r="2.5" fill="#26A69A"/>
+  </g>
+</svg>

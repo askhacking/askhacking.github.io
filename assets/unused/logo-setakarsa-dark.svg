@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" fill="none">
+  <defs>
+    <linearGradient id="etaSilver" x1="120" y1="30" x2="340" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#D1D5DB"/>
+      <stop offset="100%" stop-color="#9CA3AF"/>
+    </linearGradient>
+    <linearGradient id="sToska" x1="25" y1="25" x2="115" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4DB6AC"/>
+      <stop offset="100%" stop-color="#00897B"/>
+    </linearGradient>
+    <linearGradient id="sToskaDark" x1="25" y1="25" x2="115" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26A69A"/>
+      <stop offset="100%" stop-color="#00695C"/>
+    </linearGradient>
+    <linearGradient id="gununganStroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4DB6AC"/>
+      <stop offset="100%" stop-color="#26A69A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stylized Batik Parang 'S' -->
+  <!-- Main S body with layered batik curves -->
+  <g transform="translate(10, 10)">
+    <!-- Outer S shape -->
+    <path d="M100 35 C100 18, 82 12, 62 12 C38 12, 22 24, 22 44 C22 64, 40 72, 64 77 C83 81, 91 87, 91 98 C91 109, 79 116, 60 116 C42 116, 30 108, 26 95 L10 104 C17 124, 36 135, 60 135 C91 135, 111 120, 111 96 C111 75, 95 64, 68 58 C49 54, 42 49, 42 41 C42 33, 50 29, 63 29 C75 29, 83 33, 86 41 L100 35 Z"
+          fill="url(#sToska)"/>
+    <!-- Batik parang inner curves - upper section -->
+    <path d="M45 35 C50 28, 62 25, 72 28 C82 31, 88 38, 85 46 C82 54, 72 58, 62 56 C52 54, 46 48, 48 42 C50 36, 58 34, 66 36"
+          stroke="#1D1F21" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M38 52 C44 46, 56 44, 66 48 C76 52, 80 60, 74 66 C68 72, 56 72, 48 68 C40 64, 36 58, 40 52"
+          stroke="#1D1F21" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <!-- Batik parang inner curves - lower section -->
+    <path d="M55 88 C62 84, 74 86, 80 92 C86 98, 84 106, 76 110 C68 114, 56 112, 50 106 C44 100, 46 92, 54 88"
+          stroke="#1D1F21" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M30 100 C38 96, 50 98, 56 104 C62 110, 60 118, 52 122 C44 126, 32 124, 26 118 C20 112, 22 104, 30 100"
+          stroke="#1D1F21" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <!-- Circuit nodes inside S -->
+    <circle cx="72" cy="38" r="3" fill="#FFFFFF"/>
+    <circle cx="58" cy="62" r="3" fill="#FFFFFF"/>
+    <circle cx="70" cy="96" r="3" fill="#FFFFFF"/>
+    <circle cx="40" cy="112" r="3" fill="#FFFFFF"/>
+    <!-- White gap separators for batik segments -->
+    <path d="M88 42 L102 36" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 98 L28 92" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- 'eta' in Metallic Silver -->
+  <text x="130" y="118" fill="url(#etaSilver)" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="-3">eta</text>
+
+  <!-- Gunungan Daun Wayang Circuit Icon on Top-Right - Full Circuit Tree -->
+  <g transform="translate(340, 5)">
+    <!-- Gunungan outer silhouette -->
+    <path d="M75 8 C95 40, 130 85, 138 130 C141 148, 132 165, 115 170 L35 170 C18 165, 9 148, 12 130 C20 85, 55 40, 75 8 Z"
+          fill="rgba(38,166,154,0.08)" stroke="url(#gununganStroke)" stroke-width="2.5"/>
+    <!-- Central trunk -->
+    <line x1="75" y1="22" x2="75" y2="170" stroke="#D1D5DB" stroke-width="2.5"/>
+    <!-- Full circuit tree branches - Layer 1 (top) -->
+    <path d="M75 40 L60 55 L48 55 M75 40 L90 55 L102 55" stroke="#26A69A" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="46" cy="55" r="3" fill="#26A69A"/>
+    <circle cx="104" cy="55" r="3" fill="#26A69A"/>
+    <!-- Layer 2 -->
+    <path d="M75 62 L55 78 L40 78 M75 62 L95 78 L110 78" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="38" cy="78" r="3" fill="#4DB6AC"/>
+    <circle cx="112" cy="78" r="3" fill="#4DB6AC"/>
+    <!-- Layer 3 -->
+    <path d="M75 85 L52 102 L35 102 L28 95 M75 85 L98 102 L115 102 L122 95" stroke="#26A69A" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="26" cy="93" r="3" fill="#26A69A"/>
+    <circle cx="124" cy="93" r="3" fill="#26A69A"/>
+    <!-- Layer 4 -->
+    <path d="M75 108 L50 126 L32 126 M75 108 L100 126 L118 126" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="30" cy="126" r="3" fill="#FFFFFF"/>
+    <circle cx="120" cy="126" r="3" fill="#FFFFFF"/>
+    <!-- Layer 5 -->
+    <path d="M75 130 L55 148 L40 148 M75 130 L95 148 L110 148" stroke="#26A69A" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="38" cy="148" r="3" fill="#26A69A"/>
+    <circle cx="112" cy="148" r="3" fill="#26A69A"/>
+    <!-- Base roots -->
+    <path d="M75 170 L60 182 M75 170 L90 182" stroke="#4DB6AC" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="58" cy="184" r="2.5" fill="#4DB6AC"/>
+    <circle cx="92" cy="184" r="2.5" fill="#4DB6AC"/>
+  </g>
+
+  <!-- 'Karsa' in Pure White -->
+  <text x="128" y="218" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="90" font-weight="800" letter-spacing="-2.5">Karsa</text>
+
+  <!-- Sub-tagline -->
+  <text x="132" y="250" fill="#D1D5DB" font-family="JetBrains Mono, monospace" font-size="15" font-weight="600" letter-spacing="5">IT &amp; AI SOLUTIONS</text>
+</svg>
